@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Parametric HVAC Duct Modeler",
+  "description": "A 3D parametric modeling tool for ventilation ducts (Straight, Elbow, Reducer, Offset) using Three.js and React.",
+  "requestFramePermissions": []
+}
